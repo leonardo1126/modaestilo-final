@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420">
+  <rect width="560" height="420" fill="#f2f2f2"/>
+  <g stroke="#fff" stroke-width="16" fill="none" stroke-linecap="square"><path d="M0 90H560M0 210H560M0 330H560M110 0V420M280 0V420M450 0V420"/></g>
+  <g stroke="#fff" stroke-width="7" fill="none"><path d="M0 150H560M0 270H560M195 0V420M365 0V420"/></g>
+  <rect x="300" y="226" width="130" height="90" fill="#dfe8d9"/><rect x="40" y="230" width="60" height="90" fill="#e4e4e4"/>
+  <g fill="none"><path d="M280 210c0 0-26-22-26-44a26 26 0 0 1 52 0c0 22-26 44-26 44z" fill="#000"/><circle cx="280" cy="166" r="9" fill="#fff"/></g>
+  <rect x="44" y="292" width="472" height="87" rx="10" fill="#fff" stroke="#dedede"/>
+  <text x="66" y="326" font-family="sans-serif" font-size="22" font-weight="bold">Paucarpata, Arequipa</text>
+  <text x="66" y="356" font-family="sans-serif" font-size="18" fill="#333">Abrir en Google Maps</text>
+</svg>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Moda & Estilo: información de la empresa en formato de marcos (frames).">
+  <title>Nosotros (frames) | Moda &amp; Estilo</title>
+</head>
+<!-- Marcos: cabecera arriba, menú lateral a la izquierda y contenido a la derecha -->
+<frameset rows="150,*" frameborder="0" border="0" framespacing="0">
+  <frame src="frame-cabecera.html" name="cabecera" scrolling="no" noresize title="Cabecera">
+  <frameset cols="260,*" frameborder="0" border="0" framespacing="0">
+    <frame src="frame-menu.html" name="menu" title="Menú de la empresa">
+    <frame src="frame-contenido.html" name="contenido" title="Contenido de la empresa">
+  </frameset>
+  <noframes><body><p>Tu navegador no admite frames. <button type="button" data-ir="nosotros.html">Ir a Nosotros</button></p>  <script src="js/navegacion.js" defer></script>
+</body></noframes>
+</frameset>
+</html>
